@@ -54,7 +54,7 @@ export default function Navbar() {
                
               </div>
               <span className="text-sm text-foreground/70 -mt-0.5">
-                  Transforming Ideas Into Reality...
+                  Transforming Ideas Into Reality......
                 </span>
             </div>
           </Link>
